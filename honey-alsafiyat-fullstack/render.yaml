@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: honey-alsafiyat-store
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: store-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: UPLOADS_DIR
+        value: /var/data/uploads
+      - key: SITE_URL
+        value: https://honeyalsafiyat.com
+      - key: ADMIN_NAME
+        value: إدارة صفو الصافيات
+      - key: ADMIN_EMAIL
+        value: aime1965us@yahoo.com
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        value: عسل ومناحل صفو الصافيات <orders@honeyalsafiyat.com>

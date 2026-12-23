@@ -1,0 +1,18 @@
+{
+  "name": "عسل ومناحل صفو الصافيات",
+  "short_name": "صفو الصافيات",
+  "description": "عسل طبيعي ومنتجات نحل وعناية شخصية في الأردن منذ 2018. توصيل لجميع المحافظات برسوم ثابتة 3 دنانير.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdf7",
+  "theme_color": "#1c1410",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
